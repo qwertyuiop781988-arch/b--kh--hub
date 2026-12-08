@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10070d"><title>BÁ KHÍ HUB – RED EDITION</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0%,#431027 0,#130911 42%,#08070b 100%);color:#fff;font:15px system-ui,Arial;min-height:100vh;padding:18px 14px 32px}.wrap{max-width:480px;margin:auto}.top{border:1px solid #8e1747;background:linear-gradient(135deg,#260b1b,#100b14);border-radius:20px;padding:20px;box-shadow:0 10px 35px #0009}.tag{color:#ff548e;font-size:11px;letter-spacing:3px;font-weight:800}.title{font-size:28px;font-weight:950;letter-spacing:1px;margin:5px 0}.sub{color:#c7aab8;font-size:12px}.status{display:flex;align-items:center;gap:8px;margin-top:16px;color:#d7c3cd;font-size:12px}.dot{width:8px;height:8px;border-radius:50%;background:#ff3978;box-shadow:0 0 12px #ff3978}.section{font-weight:800;margin:22px 4px 10px;color:#ff8bb2;letter-spacing:1px;font-size:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:linear-gradient(145deg,#21101b,#120d15);border:1px solid #54213a;border-radius:15px;padding:14px;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.tile strong{font-size:14px}.tile small{color:#a98d9b;font-size:11px}.switch{align-self:flex-end;width:42px;height:24px;border-radius:20px;background:#49313e;position:relative;border:0;padding:0}.switch:after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#cbb9c3;left:3px;top:3px;transition:.2s}.switch.on{background:#b51e55}.switch.on:after{left:21px;background:#fff}.wide{margin-top:14px;background:#170e16;border:1px solid #54213a;border-radius:15px;padding:14px;color:#cdb8c3;font-size:12px;line-height:1.5}.btn{width:100%;margin-top:12px;border:1px solid #d32b68;background:linear-gradient(90deg,#8d123e,#d32667);color:#fff;border-radius:13px;padding:13px;font-weight:800;font-size:14px}.foot{text-align:center;color:#806b77;font-size:10px;margin:18px 0 4px}
+</style></head><body><main class="wrap">
+<header class="top"><div class="tag">RED EDITION • MOBILE UI</div><div class="title">BÁ KHÍ HUB</div><div class="sub">Bảng điều khiển giao diện dành cho điện thoại</div><div class="status"><span class="dot"></span><span id="status">Giao diện đã sẵn sàng</span></div></header>
+<div class="section">TÍNH NĂNG • GIAO DIỆN MẪU</div><div class="grid" id="grid">
+<div class="tile"><strong>Auto Farm</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Auto Farm"></button></div>
+<div class="tile"><strong>Gather Mobs</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Gather Mobs"></button></div>
+<div class="tile"><strong>Dojo Quests</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Dojo Quests"></button></div>
+<div class="tile"><strong>Find Volcano</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Find Volcano"></button></div>
+<div class="tile"><strong>Auto Boss</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Auto Boss"></button></div>
+<div class="tile"><strong>Race V2 / V3 / V4</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Race V2 V3 V4"></button></div>
+<div class="tile"><strong>Dragon Race</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Dragon Race"></button></div>
+<div class="tile"><strong>Fix Lag</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Fix Lag"></button></div>
+<div class="tile"><strong>Auto V4 Trials</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Auto V4 Trials"></button></div>
+<div class="tile"><strong>Chest Finder</strong><small>Chỉ bật/tắt hiển thị</small><button class="switch" aria-label="Chest Finder"></button></div>
+</div>
+<div class="wide"><b style="color:#ff8bb2">Lưu ý:</b> Đây là bản giao diện HTML chạy trong trình duyệt điện thoại, không phải cửa sổ nổi trong Roblox. Các nút chỉ đổi trạng thái giao diện, không thực hiện Auto Farm, Auto Boss hay tác động đến Blox Fruits.</div>
+<button class="btn" id="reset">ĐẶT LẠI TẤT CẢ NÚT</button><div class="foot">BÁ KHÍ HUB • RED EDITION</div>
+</main><script>
+const switches=[...document.querySelectorAll('.switch')];switches.forEach(s=>s.addEventListener('click',()=>{s.classList.toggle('on');document.getElementById('status').textContent=s.classList.contains('on')?'Đã bật một mục giao diện':'Giao diện đã sẵn sàng'}));document.getElementById('reset').addEventListener('click',()=>{switches.forEach(s=>s.classList.remove('on'));document.getElementById('status').textContent='Đã đặt lại giao diện'});
+</script></body></html>
